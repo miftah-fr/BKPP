@@ -1,2 +1,1 @@
-# BKPP
-Project BKPP
+Aplikasi ini dibuat untuk mensimulasikan penjualan tiket kereta api di terminal. Program akan menghitung harga tiket secara otomatis berdasarkan empat hal: rute tujuan, kelas perjalanan, usia penumpang, dan periode keberangkatan
